@@ -27,10 +27,10 @@
     {
       "title": "Comutação",
       "year": "2023",
-      "technique": "Porcelain. Plaster mold construction. 9 x 18 x 6 cm​​​​​​​​​​​​​​",
+      "technique": "Porcelain. Plaster mold construction.\n9 x 18 x 6 cm",
       "images": [
         {
-          "file": "Comutacao-2023-1.jpg",
+          "file": "Comutacao-2023-3.jpg",
           "dimensions": "",
           "order": 1
         },
@@ -40,12 +40,12 @@
           "order": 2
         },
         {
-          "file": "Comutacao-2023-3.jpg",
+          "file": "Comutacao-2023-4.jpg",
           "dimensions": "",
           "order": 3
         },
         {
-          "file": "Comutacao-2023-4.jpg",
+          "file": "Comutacao-2023-1.jpg",
           "dimensions": "",
           "order": 4
         }
@@ -54,7 +54,7 @@
     {
       "title": "Corpo ausente",
       "year": "2023",
-      "technique": "Stoneware. Plaster mold construction. 8 x 8 x 18 cm",
+      "technique": "Stoneware. Plaster mold construction.\n8 x 8 x 18 cm",
       "images": [
         {
           "file": "Corpo-ausente-2023-2.jpg",
@@ -343,7 +343,7 @@
         },
         {
           "file": "Limbo-2025-4.jpg",
-          "dimensions": "54 x 54 x 7 cm",
+          "dimensions": "55 x 25 x 28 cm",
           "order": 3
         },
         {
@@ -366,20 +366,20 @@
     {
       "title": "Enfants du chaos",
       "year": "2026",
-      "technique": "Dyes, paraffin and linseed oil on paper. 41,5 × 29,7 cm",
+      "technique": "Dyes, paraffin and linseed oil on paper. \n41.5 x 29.7 cm",
       "images": [
         {
-          "file": "Enfants du Chaos-2026-2.jpeg",
+          "file": "Enfants du Chaos-2026-1.jpeg",
           "dimensions": "",
           "order": 1
         },
         {
-          "file": "Enfants du Chaos-2026-1.jpeg",
+          "file": "Enfants du Chaos-2026-2.jpeg",
           "dimensions": "",
           "order": 2
         },
         {
-          "file": "Enfants du Chaos-2026-14.jpeg",
+          "file": "Enfants du Chaos-2026-3.jpeg",
           "dimensions": "",
           "order": 3
         },
@@ -399,64 +399,94 @@
           "order": 6
         },
         {
-          "file": "Enfants du Chaos-2026-22.jpeg",
+          "file": "Enfants du Chaos-2026-7.jpeg",
           "dimensions": "",
           "order": 7
         },
         {
-          "file": "Enfants du Chaos-2026-7.jpeg",
+          "file": "Enfants du Chaos-2026-8.jpeg",
           "dimensions": "",
           "order": 8
         },
         {
-          "file": "Enfants du Chaos-2026-13.jpeg",
+          "file": "Enfants du Chaos-2026-9.jpeg",
           "dimensions": "",
           "order": 9
         },
         {
-          "file": "Enfants du Chaos-2026-8.jpeg",
+          "file": "Enfants du Chaos-2026-10.jpeg",
           "dimensions": "",
           "order": 10
         },
         {
-          "file": "Enfants du Chaos-2026-10.jpeg",
+          "file": "Enfants du Chaos-2026-11.jpeg",
           "dimensions": "",
           "order": 11
         },
         {
-          "file": "Enfants du Chaos-2026-16.jpeg",
+          "file": "Enfants du Chaos-2026-12.jpeg",
           "dimensions": "",
           "order": 12
         },
         {
-          "file": "Enfants du Chaos-2026-15.jpeg",
+          "file": "Enfants du Chaos-2026-13.jpeg",
           "dimensions": "",
           "order": 13
         },
         {
-          "file": "Enfants du Chaos-2026-23.jpeg",
+          "file": "Enfants du Chaos-2026-14.jpeg",
           "dimensions": "",
           "order": 14
         },
         {
-          "file": "Enfants du Chaos-2026-19.jpeg",
+          "file": "Enfants du Chaos-2026-15.jpeg",
           "dimensions": "",
           "order": 15
         },
         {
-          "file": "Enfants du Chaos-2026-24.jpeg",
+          "file": "Enfants du Chaos-2026-16.jpeg",
           "dimensions": "",
           "order": 16
         },
         {
-          "file": "Enfants du Chaos-2026-20.jpeg",
+          "file": "Enfants du Chaos-2026-17.jpeg",
           "dimensions": "",
           "order": 17
         },
         {
-          "file": "Enfants du Chaos-2026-21.jpeg",
+          "file": "Enfants du Chaos-2026-18.jpeg",
           "dimensions": "",
           "order": 18
+        },
+        {
+          "file": "Enfants du Chaos-2026-19.jpeg",
+          "dimensions": "",
+          "order": 19
+        },
+        {
+          "file": "Enfants du Chaos-2026-20.jpeg",
+          "dimensions": "",
+          "order": 20
+        },
+        {
+          "file": "Enfants du Chaos-2026-21.jpeg",
+          "dimensions": "",
+          "order": 21
+        },
+        {
+          "file": "Enfants du Chaos-2026-22.jpeg",
+          "dimensions": "",
+          "order": 22
+        },
+        {
+          "file": "Enfants du Chaos-2026-23.jpeg",
+          "dimensions": "",
+          "order": 23
+        },
+        {
+          "file": "Enfants du Chaos-2026-24.jpeg",
+          "dimensions": "",
+          "order": 24
         }
       ]
     }
